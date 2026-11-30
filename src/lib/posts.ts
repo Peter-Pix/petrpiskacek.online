@@ -92,7 +92,7 @@ const SLUG_TO_CATEGORY: Record<string, string> = {
   "sny-jsou-kod": "technologie-spolecnost",
   "prekvapeny-lektor": "technologie-spolecnost",
   "zavri-hubu-nebo-otevru-terminal": "technologie-spolecnost",
-  "zednik-co-mi-vyrazil-dech": "technologie-spolecnost",
+  "pred-mesicem-nevedel-co-je-ai-agent": "technologie-spolecnost",
 
   // Život & Tvorba
   "dar-pro-ty-co-zivot-milujou": "zivot-tvorba",
