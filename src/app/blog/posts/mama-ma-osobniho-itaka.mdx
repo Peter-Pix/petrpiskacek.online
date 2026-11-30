@@ -1,0 +1,100 @@
+---
+title: "Máma má osobního ITáka. Je mu 20 let a bydlí v jejím stole."
+date: 2026-11-30
+description: "Dal jsem mámě do dvacet let starého stolního počítače Linux a agenta, který má plná práva. Řekne, co potřebuje, a on to udělá. Tohle není demo. Tohle je její počítač."
+readTime: "6 min"
+tags: [AI, agenti, OpenClaw, rodina, Linux]
+nextPost: "pred-mesicem-nevedel-co-je-ai-agent"
+---
+
+> Když máma řekne „stáhni mi WhatsApp", agent jde, stáhne instalačku, nainstaluje ji a zapne. Ona se jen dívá.
+
+Mámě je přes šedesát. Počítač, co má na stole, je starší než polovina lidí, kteří čtou tenhle článek.
+
+Je mu dvacet let. Kdysi to byl slušný stroj. Dneska je to skříň, co by v bazarech skončila za litr. Dal jsem na něj Linux a do něj agenta. A najednou je to nejlepší počítač, jaký kdy měla.
+
+Ne protože je rychlý. Protože jí rozumí.
+
+---
+
+## Co to umí
+
+Máma řekne:
+
+„Stáhni mi WhatsApp."
+
+Agent jde, najde instalačku, stáhne ji, nainstaluje, spustí. Ona nemusí vědět, co je `.deb`, co je repozitář, ani co je terminál.
+
+„Vyčisti mi disk."
+
+Projde to, co se dá smazat, a smaže to. Bez ptaní na každý soubor.
+
+„Přeskládej mi fotky."
+
+Roztřídí je podle data a místa. Přejmenuje. Udělá složky.
+
+„Přejmenuj mi ty dokumenty, ať se v tom dá vyznat."
+
+Udělá to.
+
+A pak je tu věc, kterou jsem nečekal, že bude nejdůležitější.
+
+## Deník, který si píše sám
+
+Agent si po každé práci zapíše, co udělal. Dvakrát.
+
+Jednou **lidsky**, pro mámu:
+
+> Dneska jsem ti vyčistil disk. Uvolnilo se 12 GB. Nejvíc místa zabíraly staré zálohy z roku 2019. Nechal jsem ti všechny fotky, i ty, co jsi nikdy neotevřela.
+
+Jednou **technicky**, pro mě:
+
+```
+[2026-11-28 14:22] apt install whatsapp-desktop
+[2026-11-28 14:23] dpkg -i /tmp/whatsapp.deb → OK
+[2026-11-28 14:24] systemctl enable --user whatsapp → enabled
+[2026-11-28 15:01] journalctl --vacuum-time=30d → freed 11.8G
+```
+
+Když k ní přijdu na návštěvu, otevřu si to a vidím přesně, co se dělo. Ne „něco se pokazilo". Ne „máma říká, že to nefunguje". Konkrétní příkaz, konkrétní čas, konkrétní výsledek.
+
+**To je ten rozdíl mezi „AI asistentem" a „někým, kdo se o to stará".**
+
+## Proč to není nebezpečné
+
+Má plná práva. Může instalovat, mazat, přepisovat. To zní jako recept na katastrofu.
+
+Ale:
+
+- **Běží lokálně.** Žádný cloud. Data neopouští ten počítač.
+- **Má mantinely.** Nesmí do systémových souborů, nesmí bez potvrzení mazat věci ve složkách, které nezná.
+- **Všechno loguje.** Každý krok je zapsaný. Když se něco pokazí, vím proč.
+- **Startuje se systémem.** Je tam vždycky. Nemusí se zapínat, přihlašovat, nic.
+
+Kdybych to postavil špatně, můžu jí rozbít počítač. Proto to logování není formalita. Je to **pojistka, že se dá vrátit zpátky.**
+
+## Co to znamená
+
+Máma má teď někoho, kdo je jí k dispozici 24/7. Není na telefonu. Je přímo v tom počítači.
+
+Když ta dvacet let stará grafika potřebuje ovladač, agent najde ten správnej a nainstaluje ho. Nemusí nikam volat. Nemusí čekat, až přijedu.
+
+Já mezitím dělám jiné věci. A to je celý point.
+
+**Nejde o to, že AI umí víc než člověk. Jde o to, že ten člověk pak může dělat něco zajímavějšího.**
+
+---
+
+## Co z toho plyne pro vás
+
+Pokud máte doma rodiče, kterýmu se pořád rozbíjí počítač, a vy jim to opravujete po telefonu každý druhý týden — tohle je odpověď.
+
+Ne „kupte si nový počítač". Ten starej funguje. Jen mu chybí někdo, kdo rozumí jak jemu, tak tomu, co po něm chcete.
+
+A pokud učíte, nebo se chystáte učit: tohle je lepší než jakákoliv prezentace o tom, co AI dokáže. Skutečný stroj, skutečná máma, skutečný záznam.
+
+Nic z toho není připravené. Všechno se to stalo.
+
+---
+
+*A jestli se ptáte, jestli to fakt funguje: zeptejte se mámy. Ona vám řekne, že už mi nemusí volat. To je nejlepší referenční dopis, jaký jsem kdy dostal.*

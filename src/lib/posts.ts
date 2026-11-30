@@ -71,6 +71,7 @@ const SLUG_TO_CATEGORY: Record<string, string> = {
   "ukaz-mi-tlacitko-schovej-tovarnu": "agenti-automatizace",
   "labuti-jezero": "agenti-automatizace",
   "zustal-jsem-sam-v-mistnosti-plny-robotu": "agenti-automatizace",
+  "mama-ma-osobniho-itaka": "agenti-automatizace",
 
   // Jak mluvit s AI
   "mluvime-s-kladivem": "mluveni-s-ai",
