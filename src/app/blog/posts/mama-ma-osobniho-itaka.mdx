@@ -7,7 +7,7 @@ tags: [AI, agenti, OpenClaw, rodina, Linux]
 nextPost: "pred-mesicem-nevedel-co-je-ai-agent"
 ---
 
-> Když máma řekne „stáhni mi WhatsApp", agent jde, stáhne instalačku, nainstaluje ji a zapne. Ona se jen dívá.
+> Když máma řekne „stáhni mi WhatsApp“, agent jde, stáhne instalačku, nainstaluje ji a zapne. Ona se jen dívá.
 
 Mámě je přes šedesát. Počítač, co má na stole, je starší než polovina lidí, kteří čtou tenhle článek.
 
@@ -19,11 +19,11 @@ Ne protože je rychlý. Protože jí rozumí.
 
 ## Proč zrovna Linux
 
-Někdo si možná říká: ty jsi dal důchodkyni Linux na počítač, co má ještě CD-ROMku.
+Někdo si možná říká: Ty jsi dal důchodkyni Linux na počítač, co má ještě CD-ROMku?
 
 Jo. A hned vysvětlím proč.
 
-Za prvý, Linux je daleko líp konfigurovatelnej. Má daleko menší nároky na hardware.
+Za prvý, Linux je daleko líp konfigurovatelnej a má menší nároky na hardware.
 
 A hlavně — s robotem je obří kámoš.
 
@@ -35,19 +35,19 @@ Normálně by to bylo jako žonglovat s atomovkou. Takhle je to vlastně to nejl
 
 Máma řekne:
 
-„Stáhni mi WhatsApp."
+„Stáhni mi WhatsApp.“
 
 Agent jde, najde instalačku, stáhne ji, nainstaluje, spustí. Ona nemusí vědět, co je `.deb`, co je repozitář, ani co je terminál.
 
-„Vyčisti mi disk."
+„Vyčisti mi disk.“
 
 Projde to, co se dá smazat, a smaže to. Bez ptaní na každý soubor.
 
-„Přeskládej mi fotky."
+„Přeskládej mi fotky.“
 
 Roztřídí je podle data a místa. Přejmenuje. Udělá složky.
 
-„Přejmenuj mi ty dokumenty, ať se v tom dá vyznat."
+„Přejmenuj mi ty dokumenty, ať se v tom dá vyznat.“
 
 Udělá to.
 
@@ -63,29 +63,29 @@ Jednou **lidsky**, pro mámu:
 
 Jednou **technicky**, pro mě:
 
-```
+```text
 [2026-11-28 14:22] apt install whatsapp-desktop
 [2026-11-28 14:23] dpkg -i /tmp/whatsapp.deb → OK
 [2026-11-28 14:24] systemctl enable --user whatsapp → enabled
 [2026-11-28 15:01] journalctl --vacuum-time=30d → freed 11.8G
 ```
 
-Když k ní přijdu na návštěvu, otevřu si to a vidím přesně, co se dělo. Ne „něco se pokazilo". Ne „máma říká, že to nefunguje". Konkrétní příkaz, konkrétní čas, konkrétní výsledek.
+Když k ní přijdu na návštěvu, otevřu si to a vidím přesně, co se dělo. Ne „něco se pokazilo“. Ne „máma říká, že to nefunguje“. Konkrétní příkaz, konkrétní čas, konkrétní výsledek.
 
-**To je ten rozdíl mezi „AI asistentem" a „někým, kdo se o to stará".**
+**To je ten rozdíl mezi „AI asistentem“ a „někým, kdo se o to stará“.**
 
 ## Proč to není nebezpečné
 
 Má plná práva. Může instalovat, mazat, přepisovat. To zní jako recept na katastrofu.
 
-Ale:
+A taky by to katastrofa být mohla, kdybych mu nedal mantinely.
 
-- **Běží lokálně.** Žádný cloud. Data neopouští ten počítač.
+- **Běží lokálně.** Agent běží na tom počítači. (Pokud používá cloudový model, samotné zpracování požadavků může probíhat mimo něj.)
 - **Má mantinely.** Nesmí do systémových souborů, nesmí bez potvrzení mazat věci ve složkách, které nezná.
-- **Všechno loguje.** Každý krok je zapsaný. Když se něco pokazí, vím proč.
+- **Všechno loguje.** Každý důležitý krok je zapsaný. Když se něco pokazí, vím proč.
 - **Startuje se systémem.** Je tam vždycky. Nemusí se zapínat, přihlašovat, nic.
 
-Kdybych to postavil špatně, můžu jí rozbít počítač. Proto to logování není formalita. Je to **pojistka, že se dá vrátit zpátky.**
+A ještě jedna věc: logování není kouzelná pojistka. Když agent omylem smaže důležité soubory, záznam je sám o sobě nevrátí. Proto je potřeba i zálohování. Nechci, aby se z osobního ITáka stal osobní likvidátor rodinných fotek.
 
 ## Co to znamená
 
@@ -101,12 +101,22 @@ Já mezitím dělám jiné věci. A to je celý point.
 
 ## Co z toho plyne pro vás
 
-Ne „kupte si nový počítač". Ten starej funguje. Jen mu chybí někdo, kdo rozumí jak jemu, tak tomu, co po něm chcete.
+Ne „kupte si nový počítač“. Ten starej funguje. Jen mu chybí někdo, kdo rozumí jak jemu, tak tomu, co po něm chcete.
 
 A pokud učíte, nebo se chystáte učit: tohle je lepší než jakákoliv prezentace o tom, co AI dokáže. Skutečný stroj, skutečná máma, skutečný záznam.
 
-Nic z toho není přibarvené. Všechno se to stalo. True story bro.
+Nic z toho není přibarvené. Všechno se to stalo.
+
+True story bro.
 
 ---
 
-*A jestli se ptáte, jestli to fakt funguje: zeptejte se mámy. Předtím to bylo plný fotek a aplikací, co nikdo nepoužívá. Teď má počítač vyvoněnej jak filmovou hvězdu a disky uklizený jak prezidentskej apartmán v hotelu Four Seasons. Zkrátka je snažší říct, prosím tě, udělej to, než se dlouze proklikávat nastavením.*
+*A jestli se ptáte, jestli to fakt funguje: zeptejte se mámy.*
+
+Předtím to bylo plný fotek a aplikací, který nikdo nepoužíval. Ten počítač trpěl.
+
+Teď má počítač vyvoněnej jak filmová hvězda a disky uklizený jak prezidentskej apartmán v hotelu Four Seasons.
+
+Zkrátka je snažší říct „prosím tě, udělej to“, než se dlouze proklikávat nastavením.
+
+**Možná je tohle konečně technologie, která se přizpůsobila člověku. Ne naopak.**
