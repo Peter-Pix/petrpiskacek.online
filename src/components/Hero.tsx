@@ -22,7 +22,7 @@ export default function Hero() {
               <EchoTrigger sectionId="hero" />
             </div>
             <h1 className="headline-xl mt-6 max-w-3xl !text-[clamp(2.65rem,6.2vw,5.4rem)]">
-              Na počítače jsem čekal celý život.
+              Na tohle jsem čekal celý život.
             </h1>
             <p className="subhead mt-7 max-w-2xl">
               Programovat jsem začal jako dítě. Už tehdy jsem snil o tom, že jednou budu moci

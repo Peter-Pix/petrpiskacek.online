@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(defaultUrl),
   title: "Petr Piskáček — příběh, vize, proč to dělám",
   description:
-    "Na počítače jsem čekal celý život. Osobní příběh Petra Piskáčka o AI, technologiích, experimentech a myšlení.",
+    "Na tohle jsem čekal celý život. Osobní příběh Petra Piskáčka o AI, technologiích, experimentech a myšlení.",
   keywords: [
     "Petr Piskáček",
     "AI příběh",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Petr Piskáček — příběh, vize, proč to dělám",
-    description: "Na počítače jsem čekal celý život. Příběh o AI, technologiích, experimentech a myšlení.",
+    description: "Na tohle jsem čekal celý život. Příběh o AI, technologiích, experimentech a myšlení.",
     type: "website",
     locale: "cs_CZ",
     url: defaultUrl,
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Petr Piskáček — příběh, vize, proč to dělám",
-    description: "Na počítače jsem čekal celý život. Příběh o AI, technologiích, experimentech a myšlení.",
+    description: "Na tohle jsem čekal celý život. Příběh o AI, technologiích, experimentech a myšlení.",
     images: [`${defaultUrl}/og-image.png`],
   },
 };
