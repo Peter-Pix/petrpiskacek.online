@@ -45,8 +45,25 @@ export default function BlogPage() {
     <main className="min-h-screen" style={{ background: "var(--bg)", color: "var(--text)" }}>
       <Nav />
 
-      <header className="border-b pt-28 pb-14 sm:pt-36 sm:pb-20" style={{ borderColor: "var(--border)" }}>
-        <div className="container-apple px-5 sm:px-8">
+      <header className="relative overflow-hidden pb-16 pt-28 sm:pb-24 sm:pt-36">
+        {/* Jemné pozadí z fotky: 80% černý overlay + radiální rozpuštění do pozadí. */}
+        <div aria-hidden className="pointer-events-none absolute inset-0">
+          <div
+            className="absolute inset-0 bg-cover"
+            style={{
+              backgroundImage: "url('/images/blog-hero.jpg')",
+              backgroundPosition: "center 32%",
+              WebkitMaskImage: "radial-gradient(ellipse 74% 92% at 50% 45%, #000 32%, transparent 82%)",
+              maskImage: "radial-gradient(ellipse 74% 92% at 50% 45%, #000 32%, transparent 82%)",
+            }}
+          />
+          <div className="absolute inset-0" style={{ backgroundColor: "rgba(0,0,0,0.8)" }} />
+          <div
+            className="absolute inset-0"
+            style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 25%, var(--bg) 85%)" }}
+          />
+        </div>
+        <div className="container-apple relative px-5 sm:px-8">
           <Link href="/" className="text-sm transition-colors hover:text-[var(--gold)]" style={{ color: "var(--text-muted)" }}>
             ← zpět
           </Link>
