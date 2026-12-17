@@ -165,6 +165,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <p className="eyebrow mt-10" style={{ color: "var(--gold)" }}>{category.label}</p>
         )}
         <h1 className="mt-5 text-[2.5rem] font-bold tracking-tight leading-[1.1] max-sm:text-[2rem]">{post.title}</h1>
+        {post.hook && (
+          <p className="mt-3 text-lg italic leading-relaxed sm:text-xl" style={{ color: "var(--text-muted)" }}>{post.hook}</p>
+        )}
         <div className="mt-5 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.12em]" style={{ color: "var(--text-muted)" }}>
           <time dateTime={post.date}>{post.date}</time>
           <span>·</span>

@@ -13,6 +13,7 @@ export interface PostMeta {
 
 export interface PostData extends PostMeta {
   content: string;
+  hook?: string;
   nextPost?: string;
   attachment?: string;
   attachmentLabel?: string;
@@ -180,6 +181,7 @@ export function getPost(slug: string): PostData | null {
     readTime: frontmatter.readTime || calcReadTime(content),
     featured: frontmatter.featured === "true",
     content,
+    hook: frontmatter.hook,
     nextPost: frontmatter.nextPost,
     attachment: frontmatter.attachment,
     attachmentLabel: frontmatter.attachmentLabel,
