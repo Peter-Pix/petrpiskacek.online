@@ -58,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-screen bg-[var(--bg)] text-[var(--text)] antialiased selection:bg-gold/30 selection:text-white">
         <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID!} />
         {children}
-        <Footer tagline="AI, psychologie a kód." />
+        <Footer />
       </body>
     </html>
   );

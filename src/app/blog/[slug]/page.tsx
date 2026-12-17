@@ -1,7 +1,8 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import Nav from "@/components/Nav";
 import TrackedArticleLink from "@/components/TrackedArticleLink";
-import { getAllSlugs, getPost } from "@/lib/posts";
+import { getAllSlugs, getPost, getCategoryForSlug } from "@/lib/posts";
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -129,7 +130,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   if (!post) {
     return (
-      <main className="min-h-screen bg-[var(--bg)] text-[var(--text)]">
+      <main className="min-h-screen" style={{ background: "var(--bg)", color: "var(--text)" }}>
+        <Nav />
         <div className="container-read mx-auto px-6 py-24">
           <Link href="/blog" className="text-sm text-[var(--text-muted)] hover:text-[var(--gold)] transition-colors">
             ← Blog
@@ -142,22 +144,33 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const nextPost = post.nextPost ? getPost(post.nextPost) : null;
 
+  const category = getCategoryForSlug(post.slug);
+
   return (
-    <main className="min-h-screen bg-[var(--bg)] text-[var(--text)]">
-      <article className="container-read mx-auto px-6 py-24">
-        <Link href="/blog" className="text-sm text-[var(--text-muted)] hover:text-[var(--gold)] transition-colors">
+    <main className="min-h-screen" style={{ background: "var(--bg)", color: "var(--text)" }}>
+      <Nav />
+      <article className="container-read mx-auto break-words px-5 pb-24 pt-28 sm:px-6 sm:pt-32">
+        <Link href="/blog" className="text-sm transition-colors hover:text-[var(--gold)]" style={{ color: "var(--text-muted)" }}>
           ← Blog
         </Link>
-        <h1 className="mt-8 text-[2.5rem] font-bold tracking-tight leading-[1.1] max-sm:text-[2rem]">{post.title}</h1>
-        <time dateTime={post.date} className="mt-3 block text-sm text-[var(--text-muted)]">{post.date}</time>
+        {category && (
+          <p className="eyebrow mt-10" style={{ color: "var(--gold)" }}>{category.label}</p>
+        )}
+        <h1 className="mt-5 text-[2.5rem] font-bold tracking-tight leading-[1.1] max-sm:text-[2rem]">{post.title}</h1>
+        <div className="mt-5 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.12em]" style={{ color: "var(--text-muted)" }}>
+          <time dateTime={post.date}>{post.date}</time>
+          <span>·</span>
+          <span>{post.readTime}</span>
+        </div>
+        <div className="mt-10 h-px w-full bg-gradient-to-r from-[var(--border)] to-transparent" />
 
-        <div className="mt-12 space-y-6 text-[1.0625rem] leading-relaxed text-[var(--text-secondary)] max-sm:text-[1rem]">
+        <div className="mt-10 space-y-6 text-[1.0625rem] leading-[1.8] text-[var(--text-secondary)] max-sm:text-[1rem]">
           {renderMdx(post.content)}
         </div>
 
         {post.attachment && (
-          <section className="mt-16 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5">
-            <p className="text-xs font-medium uppercase tracking-wider text-[var(--gold)]">Příloha</p>
+          <section className="glass mt-16 rounded-2xl p-6">
+            <p className="section-label" style={{ color: "var(--gold)" }}>Příloha</p>
             <div className="mt-2 flex items-start justify-between gap-4">
               <div>
                 <h2 className="text-lg font-semibold text-[var(--text)]">{post.attachmentLabel}</h2>
@@ -178,8 +191,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         )}
 
         {nextPost && (
-          <section className="mt-16 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5">
-            <p className="text-xs font-medium uppercase tracking-wider text-[var(--gold)]">Další článek</p>
+          <section className="glass mt-16 rounded-2xl p-6">
+            <p className="section-label" style={{ color: "var(--gold)" }}>Další článek</p>
             <TrackedArticleLink slug={nextPost.slug} location="blog_article_next" className="group mt-2 block">
               <h2 className="text-lg font-semibold transition-colors group-hover:text-[var(--gold)]">{nextPost.title}</h2>
               <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">{nextPost.description}</p>
