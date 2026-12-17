@@ -24,6 +24,19 @@ export function useReveal<T extends HTMLElement = HTMLDivElement>({
     const el = ref.current;
     if (!el) return;
 
+    // U vysokých sekcí (typicky dlouhý seznam projektů) může být 10 % elementu
+    // víc, než kolik se vejde do viewportu. Observer s takovým thresholdem
+    // nikdy nezabere a obsah zůstane navždy na opacity: 0.
+    const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+    const maxReachableThreshold = Math.min(
+      1,
+      (viewportHeight * 0.9) / Math.max(el.getBoundingClientRect().height, 1)
+    );
+    const effectiveThreshold = Math.min(
+      threshold,
+      Math.max(0.01, maxReachableThreshold)
+    );
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -31,7 +44,7 @@ export function useReveal<T extends HTMLElement = HTMLDivElement>({
           observer.unobserve(el);
         }
       },
-      { threshold, rootMargin }
+      { threshold: effectiveThreshold, rootMargin }
     );
 
     observer.observe(el);
