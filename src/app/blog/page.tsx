@@ -57,7 +57,7 @@ export default function BlogPage() {
               maskImage: "radial-gradient(ellipse 74% 92% at 50% 45%, #000 32%, transparent 82%)",
             }}
           />
-          <div className="absolute inset-0" style={{ backgroundColor: "rgba(0,0,0,0.8)" }} />
+          <div className="absolute inset-0" style={{ backgroundColor: "rgba(0,0,0,0.7)" }} />
           <div
             className="absolute inset-0"
             style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 25%, var(--bg) 85%)" }}
