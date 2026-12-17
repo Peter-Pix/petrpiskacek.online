@@ -45,22 +45,61 @@ export default function BlogExplorer({
           <TrackedArticleLink
             slug={featured.slug}
             location="blog_featured"
-            className="glass card-hover group block rounded-3xl p-8 sm:p-12"
+            className="group relative block overflow-hidden rounded-3xl border"
+            style={{ borderColor: "var(--border)" }}
           >
-            <p className="section-label" style={{ color: "var(--gold)" }}>
-              Featured článek
-            </p>
-            <h2 className="mt-6 text-3xl font-semibold leading-tight tracking-tight transition-colors group-hover:text-[var(--gold)] sm:text-4xl">
-              {featured.title}
-            </h2>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed sm:text-lg" style={{ color: "var(--text-secondary)" }}>
-              {featured.description}
-            </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-[0.12em]" style={{ color: "var(--text-muted)" }}>
-              <time dateTime={featured.date}>{featured.date}</time>
-              <span>·</span>
-              <span>{featured.readTime}</span>
-              {featured.category && <span className="rounded-full border px-3 py-1" style={{ borderColor: "var(--border)" }}>{labelFor(featured.category)}</span>}
+            <div aria-hidden className="pointer-events-none absolute inset-0">
+              <div
+                className="absolute inset-0 bg-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                style={{
+                  backgroundImage: "url('/images/blog-hero.jpg')",
+                  backgroundPosition: "center 34%",
+                }}
+              />
+              <div className="absolute inset-0" style={{ backgroundColor: "rgba(0,0,0,0.65)" }} />
+              <div
+                className="absolute inset-0"
+                style={{
+                  background:
+                    "linear-gradient(to top, rgba(0,0,0,0.86) 0%, rgba(0,0,0,0.28) 55%, transparent 100%)",
+                }}
+              />
+              <div
+                className="absolute inset-0"
+                style={{
+                  background: "radial-gradient(ellipse 80% 100% at 50% 45%, transparent 35%, var(--bg) 100%)",
+                }}
+              />
+            </div>
+
+            <div className="relative z-10 flex min-h-[420px] flex-col justify-end p-8 sm:min-h-[500px] sm:p-12">
+              <p className="section-label" style={{ color: "var(--gold)" }}>
+                Featured článek
+              </p>
+              <h2 className="mt-5 max-w-3xl text-3xl font-semibold leading-tight tracking-tight text-white transition-colors group-hover:text-[var(--gold)] sm:text-4xl">
+                {featured.title}
+              </h2>
+              <p className="mt-4 max-w-2xl text-base leading-relaxed text-zinc-200 sm:text-lg">
+                {featured.description}
+              </p>
+              <div className="mt-8 flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-[0.12em] text-zinc-300">
+                <time dateTime={featured.date}>{featured.date}</time>
+                <span>·</span>
+                <span>{featured.readTime}</span>
+                {featured.category && (
+                  <span className="rounded-full border px-3 py-1" style={{ borderColor: "rgba(255,255,255,0.25)" }}>
+                    {labelFor(featured.category)}
+                  </span>
+                )}
+              </div>
+              <span className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-white">
+                Číst článek
+                <span className="flex h-9 w-9 items-center justify-center rounded-full border transition-all group-hover:border-[var(--gold)] group-hover:bg-[var(--gold)] group-hover:text-zinc-950" style={{ borderColor: "rgba(255,255,255,0.3)" }}>
+                  <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </span>
             </div>
           </TrackedArticleLink>
         </section>
