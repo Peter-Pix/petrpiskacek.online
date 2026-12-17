@@ -56,7 +56,7 @@ export default function BlogPage() {
             Technologie a AI. Myšlení a filozofie. A hlavně zkušenosti z věcí, které jsem skutečně zkusil.
           </p>
           <p className="mt-5 font-mono text-xs uppercase tracking-[0.12em]" style={{ color: "var(--text-muted)" }}>
-            {posts.length} článků · {totalMinutes} minut
+            {posts.length} článků · {totalMinutes} minut čtení
           </p>
         </div>
       </header>
