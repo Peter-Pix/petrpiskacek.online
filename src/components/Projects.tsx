@@ -5,7 +5,17 @@ import { EchoTrigger } from "./ChatBot";
 import { useReveal } from "@/lib/use-reveal";
 import { trackEvent } from "@/lib/track";
 
-const projects = [
+type ProjectCard = {
+  id: string;
+  name: string;
+  shot: string;
+  description: string;
+  detail: string;
+  link: string;
+  badge?: string;
+};
+
+const projects: ProjectCard[] = [
   {
     id: "karel",
     name: "Karel Robot",
@@ -66,6 +76,17 @@ const projects = [
       "Naučte se terminál jinak. Učitel opravuje chyby a napovídá. Lekce s příběhem. Vznikl, protože nejlepší způsob, jak se naučit terminál, je v něm chybovat — ale v bezpečí. Tady je to povolený a ještě z toho něco máš.",
     link: "https://terminall.petrpiskacek.cloud",
   },
+  {
+    id: "kasparov",
+    name: "Kašparov",
+    badge: "BETA",
+    shot: "/screenshots/kasparov.jpg",
+    description:
+      "Šachovej soupeř, kterej má co říct. Hraješ proti Stockfishi, ale proti tobě sedí Kašparov — komentuje, popichuje a mlčí, když máš na práci tah.",
+    detail:
+      "Beta experiment. Chtěl jsem zjistit, jestli AI soupeř může působit jako člověk u šachovnice — ne chatbot přilepenej k šachovnici. Kašparov má paměť na hlášky, šachovou pravdu drží Stockfish a tempo si hlídá sám. Zkus ho. A když tě naštve, je to dobrý znamení.",
+    link: "https://kasparov-playchess.vercel.app",
+  },
 ];
 
 export default function Projects() {
@@ -111,7 +132,7 @@ export default function Projects() {
               {/* Text */}
               <div className="mt-6 md:mt-8">
                 <div className="mb-3 flex items-start justify-between gap-3">
-                  <h3 className="text-2xl font-semibold md:text-3xl">
+                  <h3 className="flex flex-wrap items-center gap-2 text-2xl font-semibold md:text-3xl">
                     {project.link ? (
                       <a
                         href={project.link}
@@ -128,6 +149,14 @@ export default function Projects() {
                     ) : (
                       project.name
                     )}
+                    {project.badge ? (
+                      <span
+                        className="inline-flex items-center rounded-full border px-2 py-0.5 text-[9px] font-semibold tracking-[0.14em]"
+                        style={{ borderColor: "var(--gold)", color: "var(--gold)" }}
+                      >
+                        {project.badge}
+                      </span>
+                    ) : null}
                   </h3>
                   <EchoTrigger projectId={project.id} />
                 </div>

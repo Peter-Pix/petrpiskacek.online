@@ -64,7 +64,7 @@ export const SITE_SECTIONS: Section[] = [
     id: "projects",
     title: "Projekty",
     kind: "projects",
-    summary: "Šest live projektů. Každý má svůj důvod.",
+    summary: "Šest live projektů a jeden experiment. Každý má svůj důvod.",
     wow: "Každý projekt začal frustrací, ne nápadem.",
     keywords: ["projekty", "co postavil", "díla"],
   },
@@ -163,6 +163,18 @@ export const PROJECTS: Project[] = [
       "Učitel opravuje chyby a napovídá. Lekce s příběhem. Nejlepší způsob, jak se naučit terminál, je v něm chybovat — tady je to povolený a ještě z toho něco máš.",
     link: "https://terminall.petrpiskacek.cloud",
     keywords: ["terminall", "terminál", "příkazová", "řádka", "linux", "macos", "windows", "trénink", "učení"],
+  },
+  {
+    id: "kasparov",
+    name: "Kašparov",
+    fact: "Šachový soupeř s osobností. Hraje poctivě přes Stockfish, komentuje situačně a umí mlčet.",
+    why: "Vznikl z otázky, jestli AI u šachovnice může působit jako člověk — ne jako komentátor každýho tahu.",
+    wow: "Pamatuje si posledních 50 hlášek, takže se neopakuje. A hrozby počítá Stockfish, ne jazyk.",
+    next: "Beta. Sběr zpětné vazby na tempo, hlášky a obtížnost.",
+    detail:
+      "Beta experiment. Chtěl jsem zjistit, jestli AI soupeř může působit jako člověk u šachovnice — ne chatbot přilepenej k šachovnici. Kašparov má paměť na hlášky, šachovou pravdu drží Stockfish a tempo si hlídá sám. Zkus ho. A když tě naštve, je to dobrý znamení.",
+    link: "https://kasparov-playchess.vercel.app",
+    keywords: ["kasparov", "kašparov", "šachy", "chess", "hra", "beta", "stockfish", "soupeř"],
   },
   // ── Osobní experimenty (mimo hlavní UI, ale Echo o nich umí odpovědět) ──
   {
