@@ -120,6 +120,14 @@ function renderMdx(content: string) {
       );
     }
     if (line === "") return null;
+    // Obrázek na vlastním řádku: ![alt](src)
+    const img = line.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    if (img) {
+      return (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img key={i} src={img[2]} alt={img[1]} loading="lazy" decoding="async" className="w-full rounded-xl border border-[var(--border)] my-8" />
+      );
+    }
     return <p key={i} className="text-[var(--text-secondary)]">{renderInline(line, `p${i}`)}</p>;
   });
 }

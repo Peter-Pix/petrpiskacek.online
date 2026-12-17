@@ -84,6 +84,7 @@ const SLUG_TO_CATEGORY: Record<string, string> = {
   "proc-to-nedelaji-vsichni": "experimenty-praxe",
   "ukaz-mi-tlacitko-schovej-tovarnu": "experimenty-praxe",
   "zustal-jsem-sam-v-mistnosti-plny-robotu": "experimenty-praxe",
+  "z-nuly-do-top-10-google-za-6-mesicu": "experimenty-praxe",
 };
 
 export function getCategoryForSlug(slug: string): BlogCategory | undefined {
