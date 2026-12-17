@@ -33,29 +33,19 @@ const POSTS_DIR = path.join(process.cwd(), "src/app/blog/posts");
  */
 export const BLOG_CATEGORIES: BlogCategory[] = [
   {
-    id: "agenti-automatizace",
-    label: "Agenti & Automatizace",
-    tagline: "Nechat stroje dělat práci.",
+    id: "technologie-ai",
+    label: "Technologie a AI",
+    tagline: "Nástroje, agenti a způsob, jakým s nimi mluvím.",
   },
   {
-    id: "mluveni-s-ai",
-    label: "Jak mluvit s robotem",
-    tagline: "Prompt je dialog, ne příkaz.",
+    id: "mysleni-filozofie",
+    label: "Myšlení a filozofie",
+    tagline: "Co se děje v hlavě, ve společnosti a ve mně.",
   },
   {
-    id: "mysleni",
-    label: "Přemýšlení & Mindset",
-    tagline: "Nástroj je v hlavě, ne v ruce.",
-  },
-  {
-    id: "technologie-spolecnost",
-    label: "Technologie & Společnost",
-    tagline: "AI dělá s námi, ne pro nás.",
-  },
-  {
-    id: "zivot-tvorba",
-    label: "Důvod, proč to děláme",
-    tagline: "Proč tvořit, když žijeme.",
+    id: "experimenty-praxe",
+    label: "Experimenty a zkušenosti z praxe",
+    tagline: "Věci, které jsem postavil nebo zkusil, a co mě naučily.",
   },
 ];
 
@@ -64,40 +54,36 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
  * Každý článek patří přesně do jedné kategorie (vícenásobné by rozbilo přehlednost).
  */
 const SLUG_TO_CATEGORY: Record<string, string> = {
-  // Agenti & Automatizace
-  "kdo-nevidel-neuveri": "agenti-automatizace",
-  "automatizace-co-setri": "agenti-automatizace",
-  "proc-mam-tolik-projektu": "agenti-automatizace",
-  "ukaz-mi-tlacitko-schovej-tovarnu": "agenti-automatizace",
-  "labuti-jezero": "agenti-automatizace",
-  "zustal-jsem-sam-v-mistnosti-plny-robotu": "agenti-automatizace",
+  // Technologie a AI
+  "ai-je-trochu-jako-sexy-holka": "technologie-ai",
+  "ai-neni-prirozena": "technologie-ai",
+  "gemma-je-zdarma": "technologie-ai",
+  "labuti-jezero": "technologie-ai",
+  "mluvime-s-kladivem": "technologie-ai",
+  "parak-kterej-nezavidi": "technologie-ai",
 
-  // Jak mluvit s AI
-  "mluvime-s-kladivem": "mluveni-s-ai",
-  "nenadavam-protoze-me-to-bavi": "mluveni-s-ai",
-  "parak-kterej-nezavidi": "mluveni-s-ai",
-  "ai-je-trochu-jako-sexy-holka": "mluveni-s-ai",
-  "proc-jsem-agentovi-napsal-ustavu": "mluveni-s-ai",
+  // Myšlení a filozofie
+  "bojime-se-toho-co-nechapeme": "mysleni-filozofie",
+  "dar-pro-ty-co-zivot-milujou": "mysleni-filozofie",
+  "legendario": "mysleni-filozofie",
+  "obcas-je-dobry-mit-spatnej-napad": "mysleni-filozofie",
+  "prekvapeny-lektor": "mysleni-filozofie",
+  "proc-nas-to-stve": "mysleni-filozofie",
+  "rozkosne-nedokonalosti": "mysleni-filozofie",
+  "sny-jsou-kod": "mysleni-filozofie",
+  "vyjimecni-obycejnaci": "mysleni-filozofie",
+  "zavri-hubu-nebo-otevru-terminal": "mysleni-filozofie",
 
-  // Přemýšlení & Mindset
-  "obcas-je-dobry-mit-spatnej-napad": "mysleni",
-  "vyjimecni-obycejnaci": "mysleni",
-  "rozkosne-nedokonalosti": "mysleni",
-  "bojime-se-toho-co-nechapeme": "mysleni",
-
-  // Technologie & Společnost
-  "ai-neni-prirozena": "technologie-spolecnost",
-  "proc-nas-to-stve": "technologie-spolecnost",
-  "gemma-je-zdarma": "technologie-spolecnost",
-  "sny-jsou-kod": "technologie-spolecnost",
-  "prekvapeny-lektor": "technologie-spolecnost",
-  "zavri-hubu-nebo-otevru-terminal": "technologie-spolecnost",
-  "pred-mesicem-nevedel-co-je-ai-agent": "technologie-spolecnost",
-
-  // Život & Tvorba
-  "dar-pro-ty-co-zivot-milujou": "zivot-tvorba",
-  "legendario": "zivot-tvorba",
-  "proc-to-nedelaji-vsichni": "zivot-tvorba",
+  // Experimenty a zkušenosti z praxe
+  "automatizace-co-setri": "experimenty-praxe",
+  "kdo-nevidel-neuveri": "experimenty-praxe",
+  "nenadavam-protoze-me-to-bavi": "experimenty-praxe",
+  "pred-mesicem-nevedel-co-je-ai-agent": "experimenty-praxe",
+  "proc-jsem-agentovi-napsal-ustavu": "experimenty-praxe",
+  "proc-mam-tolik-projektu": "experimenty-praxe",
+  "proc-to-nedelaji-vsichni": "experimenty-praxe",
+  "ukaz-mi-tlacitko-schovej-tovarnu": "experimenty-praxe",
+  "zustal-jsem-sam-v-mistnosti-plny-robotu": "experimenty-praxe",
 };
 
 export function getCategoryForSlug(slug: string): BlogCategory | undefined {

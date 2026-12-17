@@ -43,7 +43,7 @@ const projects = [
     description:
       "Vědomostní graf české rapové scény. Kdo s kým, kdo kde, co kdy vyšlo. Chaos dostal řád. Přesvědčte se sami.",
     detail:
-      "Projekt shromažďuje ověřený informace a ukazuje propojení interpretů, alb, měst, žánrů. Dneska má 1200+ entit a skoro 6000 vazeb. A jo, je to k ničemu — pokud zrovna nechceš vědět, kdo produkoval beat na desku, kterou nikdo neposlouchal. Ale právě v tom je ta krása.",
+      "Projekt shromažďuje ověřený informace a ukazuje propojení interpretů, alb, tracků a událostí. Dneska má 10 350 entit a 40 295 vazeb. Z nuly se dostal do první desítky Googlu pomocí AI agentů. A jo, je to k ničemu — pokud zrovna nechceš vědět, kdo produkoval beat na desku, kterou nikdo neposlouchal. Ale právě v tom je ta krása.",
     link: "https://4rap.cz",
   },
   {
@@ -133,7 +133,7 @@ export default function Projects() {
                 </div>
 
                 <div className="longform max-w-3xl">
-                  <p className="text-lg leading-relaxed md:text-xl" style={{ color: "var(--text-primary)" }}>
+                  <p className="text-lg leading-relaxed md:text-xl" style={{ color: "var(--text)" }}>
                     {project.description}
                   </p>
                   <p className="mt-4" style={{ color: "var(--text-muted)" }}>

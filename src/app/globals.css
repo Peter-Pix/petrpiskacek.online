@@ -2,13 +2,13 @@
 @import "../vendor/ui/glass.css";
 
 @theme {
-  --color-gold: #c8962e;
-  --color-gold-light: #e4b44a;
+  --color-gold: #d4a94f;
+  --color-gold-light: #e7bd63;
 }
 
 :root {
-  --gold: #c8962e;
-  --gold-light: #e4b44a;
+  --gold: #d4a94f;
+  --gold-light: #e7bd63;
   --bg: #09090b;
   --bg-secondary: #18181b;
   --surface: rgba(255, 255, 255, 0.04);
@@ -16,28 +16,28 @@
   --border: rgba(255, 255, 255, 0.06);
   --text: #f4f4f5;
   --text-secondary: #a1a1aa;
-  --text-muted: #71717a;
+  --text-muted: #8a8a94;
   --text-inverse: #09090b;
-  --hero-gradient-1: rgba(200, 150, 46, 0.12);
-  --hero-gradient-2: rgba(200, 150, 46, 0.08);
+  --hero-gradient-1: rgba(212, 169, 79, 0.12);
+  --hero-gradient-2: rgba(212, 169, 79, 0.08);
   --hero-gradient-3: rgba(255, 255, 255, 0.02);
   --grid-line: rgba(255, 255, 255, 0.02);
   --card-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
   --tag-bg: rgba(255, 255, 255, 0.05);
   --tag-border: rgba(255, 255, 255, 0.1);
   --tag-text: #a1a1aa;
-  --badge-bg: rgba(200, 150, 46, 0.1);
-  --badge-border: rgba(200, 150, 46, 0.3);
-  --badge-text: #c8962e;
+  --badge-bg: rgba(212, 169, 79, 0.1);
+  --badge-border: rgba(212, 169, 79, 0.3);
+  --badge-text: #d4a94f;
   --input-bg: #09090b;
   --input-border: rgba(255, 255, 255, 0.1);
   --input-text: #f4f4f5;
-  --input-placeholder: #71717a;
-  --scrollbar-thumb: rgba(200, 150, 46, 0.3);
-  --selection-bg: rgba(200, 150, 46, 0.35);
-  --link-color: #c8962e;
+  --input-placeholder: #8a8a94;
+  --scrollbar-thumb: rgba(212, 169, 79, 0.3);
+  --selection-bg: rgba(212, 169, 79, 0.35);
+  --link-color: #d4a94f;
   --muted-border: rgba(255, 255, 255, 0.05);
-  --chat-user-bg: #c8962e;
+  --chat-user-bg: #d4a94f;
   --chat-user-text: #09090b;
   --chat-assistant-bg: var(--surface);
   --chat-assistant-text: #f4f4f5;
@@ -45,6 +45,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -110,7 +111,6 @@ body {
   line-height: 1.02;
   letter-spacing: -0.045em;
   font-weight: 700;
-  white-space: nowrap;
 }
 
 .headline-lg {
@@ -210,7 +210,7 @@ body {
 .btn-apple-primary:hover {
   background-color: var(--gold-light);
   transform: translateY(-2px);
-  box-shadow: 0 12px 32px -12px rgba(200, 150, 46, 0.45);
+  box-shadow: 0 12px 32px -12px rgba(212, 169, 79, 0.45);
 }
 
 .btn-apple-secondary {
@@ -222,7 +222,7 @@ body {
 .btn-apple-secondary:hover {
   border-color: var(--gold);
   color: var(--gold);
-  background: rgba(200, 150, 46, 0.06);
+  background: rgba(212, 169, 79, 0.06);
 }
 
 /* Apple nav */
@@ -309,7 +309,7 @@ body {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 50% 40%, rgba(200, 150, 46, 0.14), transparent 50%),
+    radial-gradient(circle at 50% 40%, rgba(212, 169, 79, 0.14), transparent 50%),
     radial-gradient(circle at 50% 60%, rgba(255, 255, 255, 0.02), transparent 60%);
   mask-image: radial-gradient(ellipse at 50% 50%, black 40%, transparent 78%);
   -webkit-mask-image: radial-gradient(ellipse at 50% 50%, black 40%, transparent 78%);
@@ -361,7 +361,7 @@ body {
 .card-hover:hover {
   transform: translateY(-8px) scale(1.02);
   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
-  border-color: rgba(200, 150, 46, 0.4);
+  border-color: rgba(212, 169, 79, 0.4);
 }
 
 .btn-primary {
@@ -374,7 +374,7 @@ body {
 .btn-primary:hover {
   background-color: var(--gold-light);
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px -10px rgba(200, 150, 46, 0.5);
+  box-shadow: 0 10px 30px -10px rgba(212, 169, 79, 0.5);
 }
 
 .btn-secondary {
@@ -387,26 +387,26 @@ body {
 .btn-secondary:hover {
   border-color: var(--gold);
   color: var(--gold);
-  background-color: rgba(200, 150, 46, 0.08);
+  background-color: rgba(212, 169, 79, 0.08);
 }
 
 /* Scrollbar */
 .scrollbar-thin::-webkit-scrollbar { width: 4px; }
 .scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
 .scrollbar-thin::-webkit-scrollbar-thumb {
-  background-color: rgba(200, 150, 46, 0.3);
+  background-color: rgba(212, 169, 79, 0.3);
   border-radius: 2px;
 }
 .scrollbar-thin::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(200, 150, 46, 0.5);
+  background-color: rgba(212, 169, 79, 0.5);
 }
 .scrollbar-thin {
   scrollbar-width: thin;
-  scrollbar-color: rgba(200, 150, 46, 0.3) transparent;
+  scrollbar-color: rgba(212, 169, 79, 0.3) transparent;
 }
 
 ::selection {
-  background-color: rgba(200, 150, 46, 0.35);
+  background-color: rgba(212, 169, 79, 0.35);
   color: #fff;
 }
 

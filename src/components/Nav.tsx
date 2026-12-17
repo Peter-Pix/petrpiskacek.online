@@ -7,6 +7,7 @@ import { SiteSwitcher } from "@piskacek/ui";
 const links = [
   { href: "/", label: "Domů" },
   { href: "#pribeh", label: "Příběh" },
+  { href: "#dnes", label: "Dnes" },
   { href: "#presvedceni", label: "Přesvědčení" },
   { href: "#projekty", label: "Projekty" },
   { href: "/blog", label: "Blog" },
@@ -19,7 +20,7 @@ export default function Nav() {
     <header className="nav-apple">
       <SiteSwitcher current="online" />
 
-      <ul className="hidden items-center gap-8 md:flex">
+      <ul className="hidden items-center gap-6 md:flex">
         {links.map((link) => (
           <li key={link.href}>
             <a href={link.href} className="link-apple">

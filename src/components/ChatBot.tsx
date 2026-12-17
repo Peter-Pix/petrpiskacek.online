@@ -43,13 +43,17 @@ function tryQuickReply(text: string): string | null {
 
 const FIRST_REPLIES: Record<string, string> = {
   hero:
-    "Že nekecá. Neprodává AI. Ukazuje, co umí. A dává to smysl. Celej tenhle web je důkaz, ne slib.",
+    "Petr na takový počítače čekal celý život. Nejen na práci, ale na povídání, přemýšlení a tvorbu. Dnes zkoumá, kam až se s nimi dá dojít.",
   story:
     "Že to není žádnej 'příběh úspěchu'. Je to příběh člověka, kterej potkal nástroj, kterej konečně chápe stejně jako on. A místo aby ho prodával, tak s ním staví.",
   beliefs:
     "Že si nemyslí, že AI zachrání svět. Ani že ho zničí. Je to nástroj. Jako kladivo. Můžeš s ním postavit dům, nebo někoho praštit. Rozdíl je v tom, kdo ho drží.",
   projects:
     "Že každej projekt začal frustrací, ne nápadem. Štvalo ho, že něco neexistuje, nebo že to existuje blbě. Tak to postavil. Nic víc, nic míň.",
+  today:
+    "Doofy je jeho hlavní agent a vlastní AI velín mu ukazuje, co běží a co potřebuje pozornost. Agenti si předávají práci, Petr rozhoduje o směru. Zkušenosti předává v AI Kurzech.",
+  ecosystem:
+    "Na .cz najdeš spolupráci a služby, na .cloud funkční projekty a důkazy. AI Kurzy jsou cesta, jak se naučit postupy, který Petr sám používá.",
   footer:
     "Že i patička má svůj příběh. Ale fakt bys chtěl kecat o patičce?",
 };
@@ -64,7 +68,7 @@ const PROJECT_FIRST_REPLIES: Record<string, string> = {
   scrollo:
     "Jednoduchý nástroje. Bez reklam. Všechno běží v prohlížeči — žádná databáze, žádný tracking, žádná reklama. Petr je staví, protože sám potřebuje věci, který dělaj přesně to co maj.",
   "4rap":
-    "Databáze českýho rapu. Kdo s kým, kdo co, odkud. 1200+ interpretů, skoro 6000 vazeb. Petr říká, že je to k ničemu. A v tom je krása — nedělá to pro nikoho, dělá to, protože ho to baví.",
+    "Vědomostní graf českýho rapu. 10 350 entit a 40 295 vazeb mezi interprety, tracky, alby a událostmi. Z nuly se dostal do první desítky Googlu pomocí AI agentů.",
 };
 
 // ── Helpers ────────────────────────────────────────────────────
@@ -500,8 +504,8 @@ export default function ChatBot() {
             <div
               className="flex h-7 w-7 items-center justify-center rounded-full"
               style={{
-                background: "linear-gradient(135deg, rgba(200, 150, 46, 0.2), rgba(200, 150, 46, 0.05))",
-                border: "1px solid rgba(200, 150, 46, 0.3)",
+                background: "linear-gradient(135deg, rgba(212, 169, 79, 0.2), rgba(212, 169, 79, 0.05))",
+                border: "1px solid rgba(212, 169, 79, 0.3)",
               }}
             >
               <svg
@@ -519,7 +523,7 @@ export default function ChatBot() {
               </svg>
             </div>
             <div>
-              <div className="text-sm font-medium" style={{ color: "var(--text-primary)" }}>
+              <div className="text-sm font-medium" style={{ color: "var(--text)" }}>
                 Echo
               </div>
               <div className="text-[10px] uppercase tracking-wider" style={{ color: "var(--text-muted)" }}>
@@ -543,7 +547,7 @@ export default function ChatBot() {
             className="flex items-center justify-between gap-2 border-b px-5 py-2.5 text-xs"
             style={{
               borderColor: "rgba(255, 255, 255, 0.06)",
-              backgroundColor: "rgba(200, 150, 46, 0.05)",
+              backgroundColor: "rgba(212, 169, 79, 0.05)",
             }}
           >
             <span className="truncate" style={{ color: "var(--text-muted)" }}>
@@ -568,7 +572,7 @@ export default function ChatBot() {
         >
           {messages.length === 0 && (
             <div className="flex h-full flex-col items-center justify-center text-center">
-              <p className="mb-2 text-base font-medium" style={{ color: "var(--text-primary)" }}>
+              <p className="mb-2 text-base font-medium" style={{ color: "var(--text)" }}>
                 Přemýšlím…
               </p>
             </div>
@@ -584,12 +588,12 @@ export default function ChatBot() {
                 style={{
                   backgroundColor:
                     msg.role === "user"
-                      ? "rgba(200, 150, 46, 0.15)"
+                      ? "rgba(212, 169, 79, 0.15)"
                       : "rgba(255, 255, 255, 0.04)",
-                  color: "var(--text-primary)",
+                  color: "var(--text)",
                   border:
                     msg.role === "user"
-                      ? "1px solid rgba(200, 150, 46, 0.25)"
+                      ? "1px solid rgba(212, 169, 79, 0.25)"
                       : "1px solid rgba(255, 255, 255, 0.06)",
                   borderRadius:
                     msg.role === "user"
@@ -610,8 +614,8 @@ export default function ChatBot() {
                         }}
                         className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium transition-colors"
                         style={{
-                          backgroundColor: "rgba(200, 150, 46, 0.12)",
-                          border: "1px solid rgba(200, 150, 46, 0.35)",
+                          backgroundColor: "rgba(212, 169, 79, 0.12)",
+                          border: "1px solid rgba(212, 169, 79, 0.35)",
                           color: "var(--gold)",
                         }}
                       >
@@ -680,7 +684,7 @@ export default function ChatBot() {
               aria-label="Napiš otázku pro Echa"
               rows={1}
               className="max-h-24 min-h-[36px] flex-1 resize-none bg-transparent px-1 py-1.5 text-sm outline-none"
-              style={{ color: "var(--text-primary)", caretColor: "var(--gold)" }}
+              style={{ color: "var(--text)", caretColor: "var(--gold)" }}
             />
             <button
               onClick={() => handleSend()}
@@ -775,11 +779,11 @@ export function EchoTrigger({
       title="Zeptat se Echa"
       onMouseEnter={(e) => {
         const el = e.currentTarget;
-        el.style.backgroundColor = "rgba(200, 150, 46, 0.1)";
-        el.style.borderColor = "rgba(200, 150, 46, 0.35)";
+        el.style.backgroundColor = "rgba(212, 169, 79, 0.1)";
+        el.style.borderColor = "rgba(212, 169, 79, 0.35)";
         el.style.color = "var(--gold)";
         el.style.transform = "scale(1.12)";
-        el.style.boxShadow = "0 0 20px rgba(200, 150, 46, 0.2), 0 0 40px rgba(200, 150, 46, 0.08)";
+        el.style.boxShadow = "0 0 20px rgba(212, 169, 79, 0.2), 0 0 40px rgba(212, 169, 79, 0.08)";
       }}
       onMouseLeave={(e) => {
         const el = e.currentTarget;

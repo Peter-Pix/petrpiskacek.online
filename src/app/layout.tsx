@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(defaultUrl),
   title: "Petr Piskáček — příběh, vize, proč to dělám",
   description:
-    "Nejsem tady, abych ti prodal AI. Jsem tady, abych ti ukázal, co s ní jde dělat. A proč si myslím, že to má smysl.",
+    "Na počítače jsem čekal celý život. Osobní příběh Petra Piskáčka o AI, technologiích, experimentech a myšlení.",
   keywords: [
     "Petr Piskáček",
     "AI příběh",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Petr Piskáček — příběh, vize, proč to dělám",
-    description: "Nejsem tady, abych ti prodal AI. Jsem tady, abych ti ukázal, co s ní jde dělat.",
+    description: "Na počítače jsem čekal celý život. Příběh o AI, technologiích, experimentech a myšlení.",
     type: "website",
     locale: "cs_CZ",
     url: defaultUrl,
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Petr Piskáček — příběh, vize, proč to dělám",
-    description: "Nejsem tady, abych ti prodal AI. Jsem tady, abych ti ukázal, co s ní jde dělat.",
+    description: "Na počítače jsem čekal celý život. Příběh o AI, technologiích, experimentech a myšlení.",
     images: [`${defaultUrl}/og-image.png`],
   },
 };
@@ -55,10 +55,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="cs" className="scroll-smooth" suppressHydrationWarning>
-      <body className="min-h-screen bg-zinc-950 text-zinc-100 antialiased selection:bg-gold/30 selection:text-white">
+      <body className="min-h-screen bg-[var(--bg)] text-[var(--text)] antialiased selection:bg-gold/30 selection:text-white">
         <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID!} />
         {children}
-        <Footer />
+        <Footer tagline="AI, psychologie a kód." />
       </body>
     </html>
   );

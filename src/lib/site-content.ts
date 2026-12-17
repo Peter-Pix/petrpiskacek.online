@@ -32,8 +32,8 @@ export const SITE_SECTIONS: Section[] = [
     id: "hero",
     title: "Úvod",
     kind: "hero",
-    summary: "Petr Piskáček. Ukazuje co s AI jde dělat, neprodává.",
-    wow: "Programoval od dětství. Když přišlo GPT, zamiloval se.",
+    summary: "Petr Piskáček. Programuje od dětství a dnes zkoumá, kam až vede společná tvorba s AI.",
+    wow: "Na počítače, se kterými si může povídat, přemýšlet a tvořit, čekal celý život.",
     keywords: ["úvod", "kdo", "úvodní"],
   },
   {
@@ -43,6 +43,14 @@ export const SITE_SECTIONS: Section[] = [
     summary: "Jak se z kluka, co z ničeho dělal něco, stal člověk co se zamiloval do AI.",
     wow: "První den s GPT verzí, která se nepodobala ničemu dnešnímu. A on už věděl.",
     keywords: ["příběh", "historie", "jak začal", "minulost"],
+  },
+  {
+    id: "today",
+    title: "Současná kapitola",
+    kind: "story",
+    summary: "Autonomní agenti, hlavní agent Doofy, vlastní AI velín a předávání zkušeností v AI Kurzech.",
+    wow: "Agenti si předávají práci. Petr přemýšlí, rozhoduje a určuje směr.",
+    keywords: ["dnes", "současnost", "doofy", "velín", "autonomní agenti", "ai kurzy", "ai worker"],
   },
   {
     id: "beliefs",
@@ -65,9 +73,9 @@ export const SITE_SECTIONS: Section[] = [
     title: "Ekosystém",
     kind: "hero",
     summary:
-      "Tři domény: .cz je portfolio (kdo jsem), .online je příběh (proč to dělám), .cloud je AI playground (co jsem postavil — živé aplikace).",
-    wow: "Tři propojené weby, sedm live aplikací, jeden hlas. Nikdo jiný v CZ to nemá.",
-    keywords: ["ekosystém", "domény", "doména", "web", "portfolio", "cloud", "online", "petrpiskacek"],
+      ".online je osobní příběh, .cz spolupráce a služby, .cloud skutečné projekty a důkazy. AI Kurzy předávají zkušenosti dál.",
+    wow: "Jeden příběh, funkční projekty a možnost naučit se používat stejné postupy.",
+    keywords: ["ekosystém", "domény", "doména", "web", "spolupráce", "služby", "cloud", "online", "ai kurzy", "petrpiskacek"],
   },
 ];
 
@@ -114,12 +122,23 @@ export const PROJECTS: Project[] = [
     name: "4RAP.CZ",
     fact: "Vědomostní graf české rapové scény. Kdo s kým, kdo kde, co kdy vyšlo.",
     why: "Česká scéna neměla web, kde bys zjistil, kdo je kdo.",
-    wow: "1200+ entit a skoro 6000 vazeb. Petr říká, že je to k ničemu. A v tom je krása.",
+    wow: "10 350 entit a 40 295 vazeb. Z nuly do první desítky Googlu pomocí AI agentů.",
     next: "Dotáhnout to, aby to bylo férový zdroj pro celou scénu, ne jen jeho hobby.",
     detail:
-      "Shromažďuje ověřené informace a ukazuje propojení interpretů, alb, měst, žánrů. Chaos dostal řád. 1200+ entit, skoro 6000 vazeb. K ničemu — pokud nechceš vědět, kdo produkoval beat na desku, kterou nikdo neposlouchal.",
+      "Shromažďuje ověřené informace a ukazuje propojení interpretů, alb, tracků a událostí. Chaos dostal řád. 10 350 entit, 40 295 vazeb. Z nuly do první desítky Googlu pomocí AI agentů.",
     link: "https://4rap.cz",
     keywords: ["4rap", "rap", "český rap", "rapu", "rapova", "rapová", "scéna", "hudba", "databáze", "interpret"],
+  },
+  {
+    id: "ai-worker",
+    name: "AI Worker",
+    fact: "Autonomní AI systém pro práci s daty a B2B leady.",
+    why: "Petrovi dává smysl přenechat strojům repetitivní vyhledávání a zpracování firem, ne hodiny ruční práce.",
+    wow: "Pomohl vyhledat a zpracovat 70+ B2B leadů podle konkrétní aplikace.",
+    next: "Zkušenosti z reálného nasazení Petr předává i v AI Kurzech.",
+    detail: "Podle zadané aplikace najde vhodné firmy, přečte jejich web a připraví personalizovaný e-mail včetně dostupných kontaktů. Výsledek je zpracovaný lead, ne jen seznam jmen.",
+    link: "https://petrpiskacek.cloud/ai-worker",
+    keywords: ["ai worker", "worker", "b2b", "leady", "leadů", "autonomní", "firmy"],
   },
   {
     id: "docbot",

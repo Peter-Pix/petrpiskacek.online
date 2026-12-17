@@ -66,7 +66,7 @@ Místo:
 > "Knowledge Graph — entity-relation graf s D3-force vizualizací"
 
 Něco jako:
-> "Českej rap má stovky interpretů, desek, labelů. Nikdo to nikdy nesystematizoval. Tak jsem postavil knowledge graph, kterej ty vztahy mapuje. Dneska má 1200+ entit a skoro 6000 vazeb. A jo, je to k ničemu — pokud zrovna nechceš vědět, kdo produkoval beat na desku, kterou nikdo neposlouchal. Ale právě v tom je ta krása."
+> "Českej rap má stovky interpretů, desek, labelů. Nikdo to nikdy nesystematizoval. Tak jsem postavil knowledge graph, kterej ty vztahy mapuje. Dneska má 10 350 entit a 40 295 vazeb. Z nuly se dostal do první desítky Googlu pomocí AI agentů. A jo, je to k ničemu — pokud zrovna nechceš vědět, kdo produkoval beat na desku, kterou nikdo neposlouchal. Ale právě v tom je ta krása."
 
 Každej projekt má:
 - Název
@@ -114,7 +114,7 @@ Jednoduchej footer s odkazama na .cz, .cloud, email, GitHub. Stejnej jako na .cl
 ## Design
 
 Identickej design system jako .cz a .cloud:
-- Tailwind 4, gold #c8962e
+- Tailwind 4, gold #d4a94f
 - bg-zinc-950, glass karty
 - SF Pro typografie
 - Apple-style spacing

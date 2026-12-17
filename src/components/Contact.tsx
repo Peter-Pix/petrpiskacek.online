@@ -11,9 +11,9 @@ export default function Contact() {
     <section id="kontakt" className="section-apple">
       <div ref={ref} style={style} className="container-read text-center">
         <p className="eyebrow mb-3">Kontakt</p>
-        <h2 className="headline-lg mb-4">Chceš to zkusit?</h2>
+        <h2 className="headline-lg mb-4">Napiš mi, co tě zaujalo.</h2>
         <p className="subhead mb-8 mx-auto max-w-md">
-          Chceš to zkusit? Domluvíme se, co potřebuješ, a já ti ukážu, jak to udělat.
+          Klidně jen myšlenku, otázku nebo vlastní zkušenost s AI. Když řešíš konkrétní spolupráci, najdeš mě na petrpiskacek.cz.
         </p>
         <a
           href="mailto:info@petrpiskacek.cz"

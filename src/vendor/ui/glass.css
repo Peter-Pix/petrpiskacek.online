@@ -17,5 +17,5 @@
 .glass-card:hover {
   transform: translateY(-6px) scale(1.01);
   box-shadow: 0 32px 64px -16px rgba(0, 0, 0, 0.5);
-  border-color: rgba(200, 150, 46, 0.25);
+  border-color: rgba(212, 169, 79, 0.25);
 }

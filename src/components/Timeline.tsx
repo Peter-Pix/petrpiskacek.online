@@ -109,7 +109,7 @@ export default function Timeline() {
                     }`}
                     style={{
                       backgroundColor: isActive ? "var(--gold)" : "var(--text-muted)",
-                      boxShadow: isActive ? "0 0 0 6px rgba(200, 150, 46, 0.15)" : "none",
+                      boxShadow: isActive ? "0 0 0 6px rgba(212, 169, 79, 0.15)" : "none",
                     }}
                   />
                 </div>

@@ -1,14 +1,14 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import TrackedArticleLink from "@/components/TrackedArticleLink";
-import { getAllPosts, getBlogSections, BLOG_CATEGORIES, type PostMeta } from "@/lib/posts";
+import { getAllPosts, getBlogSections, type PostMeta } from "@/lib/posts";
 
 export const metadata: Metadata = {
   title: "Blog — Petr Piskacek",
-  description: "Myšlenky o AI, programování, životě a všem mezi tím.",
+  description: "Technologie a AI, myšlení a filozofie, experimenty a zkušenosti z praxe.",
   openGraph: {
     title: "Blog — Petr Piskacek",
-    description: "Myšlenky o AI, programování, životě a všem mezi tím.",
+    description: "Technologie a AI, myšlení a filozofie, experimenty a zkušenosti z praxe.",
     url: "https://petrpiskacek.online/blog",
     siteName: "Petr Piskacek",
     locale: "cs_CZ",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Blog — Petr Piskacek",
-    description: "Myšlenky o AI, programování, životě a všem mezi tím.",
+    description: "Technologie a AI, myšlení a filozofie, experimenty a zkušenosti z praxe.",
   },
 };
 
@@ -40,7 +40,7 @@ function PostCard({ post }: { post: PostMeta }) {
     <TrackedArticleLink
       slug={post.slug}
       location="blog_index_card"
-      className="group relative flex w-[80vw] max-w-[340px] shrink-0 snap-start flex-col justify-between rounded-[1.75rem] border border-[var(--border)] bg-[var(--surface)] p-7 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] hover:-translate-y-2 hover:border-[rgba(200,150,46,0.45)] hover:shadow-[0_30px_60px_-15px_rgba(0,0,0,0.7)] max-sm:w-[84vw] sm:w-[60vw] sm:max-w-[360px] lg:w-[400px] lg:max-w-[400px] lg:p-10"
+      className="group relative flex w-[80vw] max-w-[340px] shrink-0 snap-start flex-col justify-between rounded-[1.75rem] border border-[var(--border)] bg-[var(--surface)] p-7 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] hover:-translate-y-2 hover:border-[var(--gold)] hover:shadow-[var(--card-shadow)] max-sm:w-[84vw] sm:w-[60vw] sm:max-w-[360px] lg:w-[400px] lg:max-w-[400px] lg:p-10"
       aria-label={post.title}
     >
       <div>
@@ -94,7 +94,7 @@ export default function BlogPage() {
           </Link>
           <h1 className="mt-8 text-4xl font-bold tracking-tight sm:text-5xl">Blog</h1>
           <p className="mt-4 max-w-xl text-lg text-[var(--text-secondary)]">
-            Myšlenky o AI, programování, životě a všem mezi tím.
+            Technologie a AI. Myšlení a filozofie. A hlavně zkušenosti z věcí, které jsem skutečně zkusil.
           </p>
           <p className="mt-2 text-xs font-medium uppercase tracking-wider text-[var(--text-muted)]">
             {posts.length} článků · {totalMinutes} minut myšlenek
@@ -110,7 +110,7 @@ export default function BlogPage() {
             location="blog_index_featured"
             className="glass card-hover group block rounded-2xl border-l-2 border-l-[var(--gold)] p-6 sm:p-8"
           >
-            <p className="eyebrow text-[var(--gold)]">Dnes doporučujeme</p>
+            <p className="eyebrow text-[var(--gold)]">Dnes doporučuju</p>
             <h2 className="mt-3 text-xl font-semibold leading-snug group-hover:text-[var(--gold)] transition-colors sm:text-2xl">
               {featuredPost.title}
             </h2>

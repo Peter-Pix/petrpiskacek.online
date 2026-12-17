@@ -96,7 +96,7 @@ function renderMdx(content: string) {
       }
       if (codeLines.length > 0) {
         return (
-          <pre key={i} className="bg-zinc-900 text-zinc-200 rounded-lg p-4 my-6 overflow-x-auto text-sm font-mono leading-relaxed">
+          <pre key={i} className="rounded-lg border border-[var(--border)] bg-[var(--bg-secondary)] p-4 my-6 overflow-x-auto text-sm font-mono leading-relaxed text-[var(--text-secondary)]">
             <code>{codeLines.join("\n")}</code>
           </pre>
         );
@@ -156,20 +156,20 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
 
         {post.attachment && (
-          <section className="mt-16 rounded-lg border border-zinc-800 bg-zinc-900/30 p-5">
-            <p className="text-xs font-medium uppercase tracking-wider text-amber-500">Příloha</p>
+          <section className="mt-16 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5">
+            <p className="text-xs font-medium uppercase tracking-wider text-[var(--gold)]">Příloha</p>
             <div className="mt-2 flex items-start justify-between gap-4">
               <div>
-                <h2 className="text-lg font-semibold text-zinc-100">{post.attachmentLabel}</h2>
+                <h2 className="text-lg font-semibold text-[var(--text)]">{post.attachmentLabel}</h2>
                 {post.attachmentNote && (
-                  <p className="mt-1 text-sm text-zinc-400 leading-relaxed">{post.attachmentNote}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">{post.attachmentNote}</p>
                 )}
               </div>
               <a
                 href={post.attachment}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="shrink-0 rounded-lg border border-amber-500/30 px-4 py-2 text-sm font-medium text-amber-500 transition-colors hover:bg-amber-500 hover:text-zinc-950"
+              className="shrink-0 rounded-lg border border-[var(--gold)] px-4 py-2 text-sm font-medium text-[var(--gold)] transition-colors hover:bg-[var(--gold)] hover:text-zinc-950"
               >
                 Otevřít dokument
               </a>
@@ -178,11 +178,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         )}
 
         {nextPost && (
-          <section className="mt-16 rounded-lg border border-zinc-800 bg-zinc-900/30 p-5">
-            <p className="text-xs font-medium uppercase tracking-wider text-amber-500">Další článek</p>
+          <section className="mt-16 rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5">
+            <p className="text-xs font-medium uppercase tracking-wider text-[var(--gold)]">Další článek</p>
             <TrackedArticleLink slug={nextPost.slug} location="blog_article_next" className="group mt-2 block">
-              <h2 className="text-lg font-semibold group-hover:text-amber-500 transition-colors">{nextPost.title}</h2>
-              <p className="mt-1 text-sm text-zinc-400 leading-relaxed">{nextPost.description}</p>
+              <h2 className="text-lg font-semibold transition-colors group-hover:text-[var(--gold)]">{nextPost.title}</h2>
+              <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">{nextPost.description}</p>
             </TrackedArticleLink>
           </section>
         )}

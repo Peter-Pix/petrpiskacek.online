@@ -50,6 +50,7 @@ export default function BlogHighlights() {
         <div className="space-y-6">
           {highlights.map((post) => (
             <TrackedArticleLink
+              key={post.slug}
               slug={post.slug}
               location="blog_highlights"
               className="group block rounded-xl p-5 transition-all duration-300"

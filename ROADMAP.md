@@ -4,7 +4,7 @@
 
 Všechny tři weby:
 - ✅ Live na vlastních doménách
-- ✅ Jednotný design system (Tailwind 4, gold #c8962e, Apple-style)
+- ✅ Jednotný design system (Tailwind 4, gold #d4a94f, Apple-style)
 - ✅ SiteSwitcher — rychlé přepínání mezi weby
 - ✅ .cz: Doofy chatbot s pamětí
 - ✅ .cloud: Terminál hero, Live AI Lab, Timeline, Challenge Me
